@@ -5,6 +5,10 @@ __pycache__/
 # Virtual environment
 venv/
 
+# Build artifacts
+build/
+build_spec/
+
 # Build output
 dist/
 build_temp/

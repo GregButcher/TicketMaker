@@ -20,14 +20,14 @@ REM some pyinstaller versions do not support --buildpath, avoid it for compatibi
 pyinstaller ^
  --onefile ^
  --clean ^
- --name sticker-generator ^
+ --name TicketMaker ^
  --distpath dist ^
  --specpath build_spec ^
  main.py
 
 echo.
 echo Build complete!
-echo Executable: dist\sticker-generator.exe
+echo Executable: dist\TicketMaker.exe
 echo.
-echo You can now run: dist\sticker-generator.exe labels.txt
+echo You can now run: dist\TicketMaker.exe labels.txt
 pause
