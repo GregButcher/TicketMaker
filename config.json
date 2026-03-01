@@ -1,0 +1,17 @@
+{
+  "paperSize": "A4",
+
+  "squareSize_mm": 10,
+
+  "fontName": "Helvetica",
+  "fontSize_pt": 7,
+
+  "margin_mm": 10,
+
+  "horizontalGap_mm": 2,
+  "verticalGap_mm": 2,
+
+  "maxSquaresPerRow": 12,
+
+  "drawCutLines": true
+}
