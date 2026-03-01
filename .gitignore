@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Build output
+dist/
+build_temp/
+build_spec/
+*.spec
+
+# Generated PDFs
+*.pdf
+
+# Debug/test files (optional)
+debug_*.pdf
+debug_*.py
